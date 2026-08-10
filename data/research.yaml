@@ -57,6 +57,10 @@ topics:
       light curves alone. My work develops neural process and transformer-based
       models for early-time classification on irregularly sampled, multi-band
       data, with a particular focus on TDE identification.
+    publications:
+      - title: "NAPTIME: A Neural-Process Framework for Rubin Alert Classification"
+        ref: "arXiv:2607.19236 (2026)"
+        url: "https://arxiv.org/abs/2607.19236"
 
   - tag: "CGM"
     image: "/img/research/cgm-research.png"
