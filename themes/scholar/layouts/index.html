@@ -6,21 +6,21 @@
     <div class="hero-inner">
 
       <div class="hero-text">
-        <p class="hero-eyebrow">astrophysicist · software engineer</p>
+        <p class="hero-eyebrow">software engineer · astrophysicist</p>
         <h1 class="hero-name">Nicholas Earl</h1>
-        <p class="hero-title">Ph.D. Researcher · University of Illinois Urbana-Champaign</p>
+        <p class="hero-title">Software Engineer · Center for Computational Astrophysics</p>
         <p class="hero-bio">
-          I'm a PhD researcher at the University of Illinois working with K. Decker French
-          on tidal disruption events and nuclear variability. I use probabilistic modeling
-          and machine learning to study black hole growth in photometric survey data.
-          Alongside my research, I build open-source tools and platforms for the astronomy
-          community as a software engineer at the Harvard CfA.
+          I'm a software engineer at the Center for Computational Astrophysics (CCA) at the Flatiron
+          Institute, where I develop and maintain open-source software for astronomy, principally
+          supporting the Astropy Project and contributing to scientific computing across the center.
+          I'm also an astrophysicist studying tidal disruption events and nuclear variability
+          with probabilistic modeling and machine learning.
           In my free time, I enjoy good craft beer and moonlighting as a game developer.
         </p>
         <p class="hero-collab-label">collaborations</p>
         <div class="hero-links">
           {{ range hugo.Data.collaborations.items }}
-          <a href="{{ .url }}" class="hero-link hero-link-ext" target="_blank" rel="noopener noreferrer" title="{{ .full_name }}">{{ .name }}</a>
+          <a href="{{ .url }}" class="hero-link" target="_blank" rel="noopener noreferrer" title="{{ .full_name }}">{{ .name }}</a>
           {{ end }}
         </div>
       </div>
@@ -88,7 +88,7 @@
       </article>
       {{ end }}
     </div>
-    <p class="section-more"><a href="{{ .Site.Params.ads_url }}" target="_blank" rel="noopener noreferrer">All publications on ADS ↗</a></p>
+    <p class="section-more"><a href="{{ .Site.Params.ads_url }}" target="_blank" rel="noopener noreferrer">All publications on ADS</a></p>
   </div>
 </section>
 
@@ -116,7 +116,7 @@
             <div class="software-entry-links">
               {{ range . }}
               <a href="{{ .url }}" class="software-link{{ if eq .label "github" }} primary{{ end }}"
-                 target="_blank" rel="noopener noreferrer">{{ .label }} ↗</a>
+                 target="_blank" rel="noopener noreferrer">{{ if eq .label "github" }}GitHub{{ else }}{{ .label | title }}{{ end }}</a>
               {{ end }}
             </div>
             {{ end }}
@@ -125,7 +125,7 @@
         {{ end }}
       </ul>
     </div>
-    <p class="section-more"><a href="https://github.com/{{ .Site.Params.github }}" target="_blank" rel="noopener noreferrer">All projects on GitHub ↗</a></p>
+    <p class="section-more"><a href="https://github.com/{{ .Site.Params.github }}" target="_blank" rel="noopener noreferrer">All projects on GitHub</a></p>
   </div>
 </section>
 

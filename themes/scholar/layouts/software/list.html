@@ -25,7 +25,7 @@
           <div class="software-entry-links">
             {{ range . }}
             <a href="{{ .url }}" class="software-link{{ if eq .label "github" }} primary{{ end }}"
-               target="_blank" rel="noopener noreferrer">{{ .label }} ↗</a>
+               target="_blank" rel="noopener noreferrer">{{ if eq .label "github" }}GitHub{{ else }}{{ .label | title }}{{ end }}</a>
             {{ end }}
           </div>
           {{ end }}

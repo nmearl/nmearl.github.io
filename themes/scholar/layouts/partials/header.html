@@ -3,10 +3,10 @@
     <a href="{{ "/" | relURL }}" class="site-name">{{ .Site.Title }}</a>
     <nav aria-label="Main navigation">
       <ul class="site-nav">
-        <li><a href="{{ "/#research" | relURL }}">research</a></li>
-        <li><a href="{{ "/#software" | relURL }}">software</a></li>
-        <li><a href="{{ .Site.Params.ads_url }}" target="_blank" rel="noopener noreferrer" class="ext">publications</a></li>
-        <li><a href="{{ .Site.Params.cv_pdf | relURL }}" target="_blank" class="ext">cv</a></li>
+        <li><a href="{{ "/#research" | relURL }}">Research</a></li>
+        <li><a href="{{ "/#software" | relURL }}">Software</a></li>
+        <li><a href="{{ .Site.Params.ads_url }}" target="_blank" rel="noopener noreferrer">Publications</a></li>
+        <li><a href="{{ .Site.Params.cv_pdf | relURL }}" target="_blank">CV</a></li>
         <li class="nav-icon-sep"></li>
         <li>
           <a href="mailto:{{ .Site.Params.email }}" class="nav-icon-btn" aria-label="Email">

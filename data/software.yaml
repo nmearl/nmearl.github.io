@@ -41,11 +41,11 @@ projects:
       - label: "paper"
         url: "https://arxiv.org/abs/2509.05405"
 
-  - role: "Developer"
+  - role: "Software Engineer · CCA"
     name: "Astropy"
     short: "Community-wide standards for astronomical data analysis"
     full_name: "The Astropy Project"
-    description: "Core contributor to the Astropy project, including spectroscopic and JWST-oriented infrastructure. Supporting community-wide standards for astronomical data analysis, interoperability, and reproducibility."
+    description: "Software engineer at the Flatiron Institute's Center for Computational Astrophysics, principally supporting the Astropy Project. Leads and contributes to community-oriented scientific software, core infrastructure, open-source development practices, and interoperability across the astronomy and Scientific Python ecosystems."
     links:
       - label: "github"
         url: "https://github.com/astropy/astropy"
